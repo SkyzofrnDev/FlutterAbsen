@@ -24,8 +24,8 @@ class _MyAppState extends State<MyApp> {
   ];
 
   final List<String> _titles = [
-    'Rafi App - Home',
-    'Rafi App - Profile',
+    'Dirga App - Home',
+    'Dirga App - Profile',
   ];
 
   void _onItemTapped(int index) {
@@ -37,13 +37,12 @@ class _MyAppState extends State<MyApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Rafi App',
+      title: 'Dirga App',
       theme: ThemeData(colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple)),
       home: Scaffold(
         appBar: AppBar(
           title: Text(_titles[_selectedIndex]),
         ),
-        // IndexedStack mempertahankan state tiap page
         body: IndexedStack(
           index: _selectedIndex,
           children: _pages,

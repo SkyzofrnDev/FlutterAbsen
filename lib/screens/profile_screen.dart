@@ -7,14 +7,15 @@ class ProfileScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Center(
-      child: Column(
+      child: 
+      Column(
         mainAxisSize: MainAxisSize.min,
         children: const [
-          CircleAvatar(radius: 40, backgroundImage: AssetImage('assets/images/profile.jpeg')),
+          CircleAvatar(radius: 40, backgroundImage: AssetImage('assets/images/profile.png')),
           SizedBox(height: 12),
-          Text('Rafi Julian', style: TextStyle(fontSize: 18)),
+          Text('Dirga Hardeka', style: TextStyle(fontSize: 18)),
           SizedBox(height: 6),
-          Text('juliezworkspace@example.com'),
+          Text('dirga@example.com'),
         ],
       ),
     );
